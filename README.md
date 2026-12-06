@@ -4,7 +4,7 @@ A Streamlit-hosted, tool-using multimodal agent for the fictional Tower Site wor
 
 ## Run locally
 
-Use Python 3.12 and install:
+Use Python 3.14 (matching the Streamlit Community Cloud runtime shown in the deployment logs) and install:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -19,7 +19,7 @@ streamlit run app.py
 ## Deploy on Streamlit Community Cloud
 
 1. Put this Project 4 folder in a GitHub repository. The app entry point is `app.py`.
-2. In Streamlit Community Cloud, create an app from that repository and select `app.py` as the entry point. Select Python 3.12.
+2. In Streamlit Community Cloud, create an app from that repository and select `app.py` as the entry point. Select Python 3.14 in the app's Python version settings; the `runtime.txt` also records this runtime.
 3. In the app's **Settings → Secrets**, add the keys in TOML format:
 
    ```toml

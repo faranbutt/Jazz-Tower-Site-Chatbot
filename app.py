@@ -283,7 +283,7 @@ def _render_message(message: dict[str, Any]) -> None:
                 st.image(
                     image_bytes,
                     caption=message.get("image_name", "Uploaded panel image"),
-                    use_container_width=True,
+                    width="stretch",
                 )
             steps = message.get("intermediate_steps", [])
             if not steps:
@@ -352,7 +352,7 @@ if user_query := st.chat_input("Ask a question about a site, procedure, or uploa
                     st.image(
                         image_bytes,
                         caption=image_name or "Uploaded panel image",
-                        use_container_width=True,
+                        width="stretch",
                     )
                 if not result["intermediate_steps"]:
                     st.info("No tools were called for this response.")
