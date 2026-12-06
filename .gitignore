@@ -1,0 +1,9 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.DS_Store
+*.zip
+.streamlit-upload-*
+*.sqlite3
+chroma/
